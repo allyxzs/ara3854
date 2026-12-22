@@ -1,0 +1,10 @@
+name: ara3854
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Plain Language Guide — interactive guide to cognitive support good practices with examples and frequently asked questions (ARA 3854, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3854:
+    main: src/main.cr
